@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindNum", "FindNum\FindNum.csproj", "{63F07394-0A4B-4D33-9FED-9964BC93C829}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63F07394-0A4B-4D33-9FED-9964BC93C829}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63F07394-0A4B-4D33-9FED-9964BC93C829}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63F07394-0A4B-4D33-9FED-9964BC93C829}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63F07394-0A4B-4D33-9FED-9964BC93C829}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54F3E17E-E81C-45D5-9FDD-38E72D0D7706}
+	EndGlobalSection
+EndGlobal
